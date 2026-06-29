@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AnalisisResultado4_20070401.MainPage"
+             Title="Bandera de El Salvador"
+             BackgroundColor="#FFFFFF">
+
+    <ScrollView>
+        <StackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+            <Label Text="Símbolos Patrios"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="#000000"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Representación de la Bandera Nacional:"
+                   FontSize="14"
+                   TextColor="#555555"
+                   HorizontalOptions="Center" />
+
+            <StackLayout Spacing="0" HorizontalOptions="Center" Margin="0,10,0,10">
+
+                <BoxView Color="#0047AB" 
+                         WidthRequest="300" 
+                         HeightRequest="60" />
+
+                <BoxView Color="#FFFFFF" 
+                         WidthRequest="300" 
+                         HeightRequest="60" />
+
+                <BoxView Color="#0047AB" 
+                         WidthRequest="300" 
+                         HeightRequest="60" />
+
+            </StackLayout>
+
+            <Label Text="La bandera se compone de tres franjas horizontales iguales: las dos exteriores son de color azul cobalto y la central es blanca."
+                   FontSize="13"
+                   TextColor="#333333"
+                   HorizontalTextAlignment="Center"
+                   Margin="10,0,10,0" />
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
